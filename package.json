@@ -1,0 +1,13 @@
+{
+  "name": "concert-seat-booking",
+  "version": "1.0.0",
+  "description": "Concert seat booking service: view seats, hold, pay. No double-selling, holds expire on their own.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js",
+    "loadtest": "node scripts/loadtest.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
